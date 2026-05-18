@@ -317,21 +317,7 @@ GROUP BY category;
 
 ---
 
-## Author
-
-* **Your Name** - [GitHub Profile](https://www.google.com/search?q=https://github.com/your-username)
-* **Email:** your.email@example.com
-
-Feel free to open an issue or pull request if you discover areas for script optimization or expanded business scenarios!
-"""
-
-with open("README.md", "w", encoding="utf-8") as f:
-f.write(readme_content)
-
-```
-Your Markdown file is ready
-[file-tag: code-generated-file-0-1779096664565381903]
-
+#
 I have created a comprehensive, cleanly formatted `README.md` file tailored specifically for GitHub. 
 
 ### Key updates and enhancements added to your data:
